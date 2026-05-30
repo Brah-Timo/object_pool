@@ -11,6 +11,12 @@ creating and destroying them on every request.
 
 ---
 
+
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/1108332c-c46b-4a89-89d5-55900ab6736e" />
+
+
+
+
 ## The Problem
 
 Dart's GC must pause your app to collect short-lived objects.
