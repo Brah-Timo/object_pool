@@ -1,0 +1,27 @@
+name: object_pool
+description: >-
+  A high-performance generic object pool for Dart and Flutter that reduces garbage collection pressure by reusing pre-allocated objects, ideal for games, animations, particle systems, and performance-critical applications.
+
+version: 1.0.0
+homepage: https://github.com/Brah-Timo/object_pool
+repository: https://github.com/Brah-Timo/object_pool
+issue_tracker: https://github.com/Brah-Timo/object_pool/issues
+documentation: https://pub.dev/documentation/object_pool/latest/
+
+topics:
+  - performance
+  - games
+  - memory
+  - optimization
+  - pooling
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  meta: ^1.9.0
+
+dev_dependencies:
+  test: ^1.24.0
+  benchmark_harness: ^2.2.0
+  lints: ^3.0.0
